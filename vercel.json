@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/work", "destination": "/", "permanent": false },
+    { "source": "/work/", "destination": "/", "permanent": false },
+    { "source": "/brands", "destination": "/", "permanent": false },
+    { "source": "/brands/", "destination": "/", "permanent": false }
+  ]
+}
