@@ -75,3 +75,4 @@
 .am-logo{display:block;height:2.4rem;max-width:15rem;background-color:currentColor;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat;transition:background-color .5s}
 .am-logo-tall{height:3.6rem}.am-logo-sm{height:2rem}
 @media (min-width:768px){.am-logo{height:2.8rem}.am-logo-tall{height:4.2rem}.am-logo-sm{height:2.3rem}}
+.am-r916{aspect-ratio:9/16}
