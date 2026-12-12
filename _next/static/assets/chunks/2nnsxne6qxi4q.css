@@ -63,3 +63,12 @@
 .am-browser-screen{position:relative;aspect-ratio:16/10;background:radial-gradient(80% 70% at 70% 20%,rgba(91,134,255,.35),transparent 60%),linear-gradient(160deg,#16203f,#0a0d1c)}
 .am-browser-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .am-browser-label{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.am-r23{aspect-ratio:2/3}
+.am-sites{background:#0d1124}
+.am-site{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;animation:am-site 36s linear infinite}
+.am-browser-url{display:grid;min-width:0}.am-url{grid-area:1/1;opacity:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;animation:am-url 36s linear infinite}
+.am-site-2{animation-delay:-24s}.am-site-3{animation-delay:-12s}
+@keyframes am-site{0%{opacity:0;object-position:50% 0}2%{opacity:1;object-position:50% 0}6%{object-position:50% 0}29%{opacity:1;object-position:50% 100%}33.3%{opacity:0;object-position:50% 100%}100%{opacity:0;object-position:50% 100%}}
+@keyframes am-url{0%{opacity:0}2%{opacity:1}31%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+.am-sites-cap{text-align:center;margin-top:.9rem}.am-sites-cap a{color:rgba(255,255,255,.8);text-decoration:underline;text-underline-offset:3px}.am-sites-cap a:hover{color:#fff}
+@media (prefers-reduced-motion:reduce){.am-site,.am-url{animation:none}.am-site.am-site-1,.am-url.am-site-1{opacity:1}}
